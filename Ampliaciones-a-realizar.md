@@ -1,4 +1,4 @@
-## Ampliaciones a realizar
+### Las siguientes son las ampliaciones que se deben realizar al proyecto.
 
 ## AMP-001
 ### Creación de método para calcular la distancia entre dos puntos de la clase Point
