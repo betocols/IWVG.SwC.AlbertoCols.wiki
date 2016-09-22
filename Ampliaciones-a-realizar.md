@@ -8,7 +8,7 @@ Consiste en añadir un método que dado un punto, se pueda obtener la distancia 
 
 **Nota1:** agregar las respectivas pruebas unitarias.
 
-**Nota2:** Por favor seguir las convenciones descritas en la página del [wiki].(https://github.com/betocols/IWVG.SwG.AlbertoCols/wiki/Convenciones-a-seguir)
+**Nota2:** Por favor seguir las convenciones descritas en la página del [wiki](https://github.com/betocols/IWVG.SwG.AlbertoCols/wiki/Convenciones-a-seguir).
 
 ## AMP-002
 ### Creación de método para obtener el nombre formal de un usuario de la clase User
@@ -19,7 +19,7 @@ Consiste en añadir un método que devuelva el nombre del usuario con el siguien
 
 **Nota1:** agregar las respectivas pruebas unitarias.
 
-**Nota2:** Por favor seguir las convenciones descritas en la página del [wiki].(https://github.com/betocols/IWVG.SwG.AlbertoCols/wiki/Convenciones-a-seguir)
+**Nota2:** Por favor seguir las convenciones descritas en la página del [wiki](https://github.com/betocols/IWVG.SwG.AlbertoCols/wiki/Convenciones-a-seguir).
 
 ## AMP-003
 ### Creación de método para obtener el valor mínimo del arreglo de la clase DecimalCollection
@@ -29,7 +29,7 @@ Consiste en añadir un método que devuelva el valor mínimo del arreglo del Dec
 
 **Nota1:** agregar las respectivas pruebas unitarias.
 
-**Nota2:** Por favor seguir las convenciones descritas en la página del [wiki].(https://github.com/betocols/IWVG.SwG.AlbertoCols/wiki/Convenciones-a-seguir)
+**Nota2:** Por favor seguir las convenciones descritas en la página del [wiki](https://github.com/betocols/IWVG.SwG.AlbertoCols/wiki/Convenciones-a-seguir).
 
 ## AMP-004
 ### Creación de método para obtener el inverso de una fracción de la clase Fraction
@@ -39,7 +39,7 @@ Consiste en añadir un método que dada una fracción, devuelva su inverso.
 
 **Nota1:** agregar las respectivas pruebas unitarias.
 
-**Nota2:** Por favor seguir las convenciones descritas en la página del [wiki].(https://github.com/betocols/IWVG.SwG.AlbertoCols/wiki/Convenciones-a-seguir)
+**Nota2:** Por favor seguir las convenciones descritas en la página del [wiki](https://github.com/betocols/IWVG.SwG.AlbertoCols/wiki/Convenciones-a-seguir).
 
 **Nota3:** [definición](http://recursostic.educacion.es/secundaria/edad/1esomatematicas/1quincena5/1quincena5_contenidos_3e.htm) del inverso de una fracción.
 
@@ -51,7 +51,7 @@ Consiste en añadir un método que permita sumar dos fracciones.
 
 **Nota1:** agregar las respectivas pruebas unitarias.
 
-**Nota2:** Por favor seguir las convenciones descritas en la página del [wiki].(https://github.com/betocols/IWVG.SwG.AlbertoCols/wiki/Convenciones-a-seguir)
+**Nota2:** Por favor seguir las convenciones descritas en la página del [wiki](https://github.com/betocols/IWVG.SwG.AlbertoCols/wiki/Convenciones-a-seguir).
 
 ## AMP-006
 ### Creación de método para multiplicar dos fracciones de la clase Fraction
@@ -61,4 +61,4 @@ Consiste en añadir un método que permita multiplicar dos fracciones.
 
 **Nota1:** agregar las respectivas pruebas unitarias.
 
-**Nota2:** Por favor seguir las convenciones descritas en la página del [wiki].(https://github.com/betocols/IWVG.SwG.AlbertoCols/wiki/Convenciones-a-seguir)
+**Nota2:** Por favor seguir las convenciones descritas en la página del [wiki](https://github.com/betocols/IWVG.SwG.AlbertoCols/wiki/Convenciones-a-seguir).
