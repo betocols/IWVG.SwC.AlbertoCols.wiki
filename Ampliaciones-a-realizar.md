@@ -47,7 +47,7 @@ Consiste en añadir un método que dada una fracción, devuelva su inverso.
 ### Creación de método para sumar dos fracciones de la clase Fraction
 Se pretende ampliar la funcionalidad de la clase `Fraction`
 
-Consiste en añadir un método que permita sumar dos fracciones.
+Consiste en añadir un método que devuelva un objeto de la clase `Fraction`, resultado de la suma del objeto actual más uno pasado por parámetros.
 
 **Nota1:** agregar las respectivas pruebas unitarias.
 
@@ -57,7 +57,7 @@ Consiste en añadir un método que permita sumar dos fracciones.
 ### Creación de método para multiplicar dos fracciones de la clase Fraction
 Se pretende ampliar la funcionalidad de la clase `Fraction`
 
-Consiste en añadir un método que permita multiplicar dos fracciones.
+Consiste en añadir un método que devuelva un objeto de la clase `Fraction`, resultado de la multiplicación del objeto actual más uno pasado por parámetros.
 
 **Nota1:** agregar las respectivas pruebas unitarias.
 
